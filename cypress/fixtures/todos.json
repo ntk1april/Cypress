@@ -1,0 +1,31 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "text": "Learn Cypress",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "text": "Build Next.js app",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "text": "Write tests",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "text": "Deploy to production",
+      "completed": false
+    }
+  ],
+  "sampleTodos": [
+    "Complete project documentation",
+    "Review pull requests",
+    "Update dependencies",
+    "Fix responsive layout issues",
+    "Add error handling"
+  ]
+}

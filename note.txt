@@ -1,0 +1,1 @@
+npx cypress run --record --key e32ab44c-4050-4777-a16d-707d7cc7123a
